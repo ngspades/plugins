@@ -66,7 +66,11 @@ commented. [examples/broken_example.lua](examples/broken_example.lua) shows
 what happens when a plugin fails: the server logs the error and turns off
 only that plugin. [examples/bot_escort.lua](examples/bot_escort.lua) is a game
 mode that drives the bots (a VIP escort). Every event and function is listed in
-[docs/api.md](docs/api.md).
+[docs/api.md](docs/api.md) — the short contract; the complete reference, with
+an example for each entry and the differences between the two, is the
+[Lua plugin reference in the server manual](https://ngspades.github.io/server/09-plugins-lifecycle.html),
+and the implementation is in [ngspades-server](https://github.com/ngspades/server)
+(`Plugins.c`, `Gamemodes/LuaMode.c`).
 
 To see what a plugin did, run the server with `SP_EVENTLOG=1`. Each
 `game.log` call is written as an `EVT ... plugin action=log` line. To try

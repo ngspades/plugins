@@ -3,7 +3,11 @@
 These come from the collections credited in [CREDITS.md](../CREDITS.md):
 ace-of-spades-scripts, pyspades-userscripts, PySnip and piqueserver-extras.
 They are not ported because they do not apply to Nexgen Spades, or
-cannot. Everything else is being ported, in batches.
+cannot. What does run — game modes, admin scripts and the server's built-in
+bots, maps and conduct rules that replace many of these — is listed in the
+[README's plugin list](../README.md#plugins) and in the
+[server manual](https://ngspades.github.io/server/); the API contract is
+[`docs/api.md`](api.md).
 
 | Scripts | Why |
 | --- | --- |

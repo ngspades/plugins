@@ -1,6 +1,16 @@
 # Plugin API
 
-This is the contract between a plugin and the Nexgen Spades server.
+This is the contract between a plugin and the Nexgen Spades server. It is
+the short version: every event, function and field with an example is the
+[Lua plugin reference in the server manual](https://ngspades.github.io/server/09-plugins-lifecycle.html)
+(chapters 9–14, including [the game table](https://ngspades.github.io/server/11-api-game.html),
+[player tables](https://ngspades.github.io/server/12-api-player.html) and
+[game modes and bots in Lua](https://ngspades.github.io/server/13-api-modes-bots.html)),
+and this page follows the C code where the two differ — the implementation
+is [`Plugins.c`](https://github.com/ngspades/server/blob/main/server/Source/Server/Plugins.c)
+and [`Gamemodes/LuaMode.c`](https://github.com/ngspades/server/blob/main/server/Source/Server/Gamemodes/LuaMode.c)
+in [ngspades-server](https://github.com/ngspades/server). Runnable examples
+are in [`examples/`](../examples/) in this repository.
 
 ## The file
 
